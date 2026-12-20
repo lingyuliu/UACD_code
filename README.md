@@ -40,7 +40,7 @@ We study few-step video generation, i.e., distilling a multi-step video generato
 
 ## :rocket: Installation
 
-Run the following instructions to create an Anaconda environment.
+Run the following instructions to create an Anaconda environment. All experiments are conducted on a single NVIDIA H800 80GB GPU.
 
 ```shell
 conda create -n uacd python=3.10.0
