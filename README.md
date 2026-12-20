@@ -5,9 +5,9 @@
 
 <div align="center">
     Lingyu Liu<sup>1</sup> &nbsp;&nbsp;|&nbsp;&nbsp;
-    Yaxiong Wang<sup>2* &nbsp;&nbsp;|&nbsp;&nbsp;
+    Yaxiong Wang<sup>2*</sup> &nbsp;&nbsp;|&nbsp;&nbsp;
     Li Zhu<sup>1</sup> &nbsp;&nbsp;|&nbsp;&nbsp;
-    Zhedong Zheng<sup>3*
+    Zhedong Zheng<sup>3*</sup>
 </div>
 <div align="center">
      <sup>1</sup> Xi'an Jiaotong University &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
